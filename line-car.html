@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN" id="top"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6f4ec"><title>自动循迹行驶小车 · 刘旭晗</title><meta name="description" content="参与小车软硬件联调，验证循迹信号、航向角与双轮速度控制的配合。">
+<link rel="icon" href="assets/mark.png"><link rel="stylesheet" href="style.css"><script src="site.js" defer></script></head>
+<body><a class="skip" href="#main">跳到正文</a>
+    <header class="mast"><div class="shell mast-inner">
+      <a class="wordmark" href="index.html" aria-label="刘旭晗，作品集首页">
+        <span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><b>刘旭晗</b><span class="nav-split"></span><span class="word-en" lang="en">ENGINEERING PORTFOLIO</span>
+      </a>
+      <nav aria-label="主导航"><a href="index.html#projects">项目</a><a href="index.html#credentials">证书</a><a href="index.html#about">关于</a></nav>
+    </div></header><main id="main"><div class="shell case"><section class="case-header"><p class="crumb"><a href="index.html#projects">← 项目索引</a><span>/</span>竞赛与科研</p>
+    <p class="kicker" lang="en"><i></i>Embedded control</p><h1>自动循迹行驶小车</h1><p class="case-sub">循迹与航向保持</p><p class="case-lead">赛道既有黑线弧段，也有无黑线直道。小车需要判断何时依线转向，何时依靠航向角保持直行。</p>
+    <dl class="case-meta"><div><dt>项目性质</dt><dd>TI 杯电子设计竞赛 · 团队项目</dd></div><div><dt>我的分工</dt><dd>团队成员 · 软硬件联调与外设调试</dd></div>
+    <div><dt>项目记录</dt><dd>2024.08</dd></div></dl></section><section class="case-section case-work"><div class="section-title"><p class="kicker" lang="en"><i></i>Engineering notes</p><h2 id="work-title">我的工作</h2></div><div class="work-body"><div><h3>切换循迹与直行</h3><p>有标线的路段用 8 路循迹信号计算偏差，无标线直道以串口读取的航向角作为参考。我参与传感器、轮速与运行模式之间的联调。</p></div><div><h3>核对实际执行</h3><p>用定时器采样并更新左右轮 PWM，在启停和弯直切换时核对转向与速度响应。工程中的 sensor.c、task.c、PID.c 对应感知、任务与调速。</p></div><div><h3>团队竞赛结果</h3><p>团队凭“自动行驶小车”获得 2024 年黑龙江省大学生电子设计竞赛（TI 杯）二等奖。</p></div><ul class="tags"><li>STM32F407</li><li>8 路循迹</li><li>USART</li><li>PID</li></ul></div></section><section class="case-section"><div class="section-title"><p class="kicker" lang="en"><i></i>Project record</p><h2 id="certs-title">证书</h2></div><div class="cert-grid case-certs"><article class="cert-card"><div class="cert-image"><a class="zoom " href="assets/cert-second.webp" data-zoom="case-certs" data-caption="黑龙江省大学生电子设计竞赛（TI 杯） · 省级二等奖" aria-label="放大查看黑龙江省大学生电子设计竞赛（TI 杯） · 省级二等奖"><img src="assets/cert-second.webp" alt="黑龙江省大学生电子设计竞赛（TI 杯） · 省级二等奖" loading="lazy" decoding="async"><span class="expand" aria-hidden="true">⤢</span></a></div>
+    <div class="cert-meta"><time>2024.08</time><span>省级二等奖</span></div><h3>黑龙江省大学生电子设计竞赛（TI 杯）</h3><p>自动行驶小车</p></article></div></section><details class="record"><summary>查看原始项目填写截图</summary><figure><a class="zoom " href="assets/record-car.webp" data-zoom="record" data-caption="个人分工与获奖记录（节选）" aria-label="放大查看个人分工与获奖记录（节选）"><img src="assets/record-car.webp" alt="个人分工与获奖记录（节选）" loading="lazy" decoding="async"><span class="expand" aria-hidden="true">⤢</span></a><figcaption>个人分工与获奖记录（节选）</figcaption></figure></details><div class="case-bottom"><a href="index.html#projects">← 全部项目</a><a href="gesture.html">下一项 · 双单片机手势控制云台 →</a></div></div></main><footer><div class="shell footer-inner"><span>刘旭晗 <i>/</i> 工程作品集</span>
+    <a href="mailto:2830517989@qq.com">邮件联系 ↗</a><a href="https://github.com/QAQ-cmyk">GitHub ↗</a><a class="top" href="#top">回到顶部 ↑</a></div></footer>
+<dialog id="viewer" aria-labelledby="viewer-title"><div class="viewer-head"><span id="viewer-title"></span><button type="button" data-close aria-label="关闭大图">关闭 ×</button></div>
+<div class="viewer-stage"><img id="viewer-image" alt=""></div><div class="viewer-nav"><button type="button" data-prev>← 上一张</button><span id="viewer-count" aria-live="polite"></span><button type="button" data-next>下一张 →</button></div></dialog>
+</body></html>

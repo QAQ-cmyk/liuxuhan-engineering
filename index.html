@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN" id="top"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6f4ec"><title>工程作品集 · 刘旭晗</title><meta name="description" content="刘旭晗，东北林业大学电子信息工程。嵌入式控制、Linux 系统、Android 应用与工程实训。">
+<link rel="icon" href="assets/mark.png"><link rel="stylesheet" href="style.css"><script src="site.js" defer></script></head>
+<body><a class="skip" href="#main">跳到正文</a>
+    <header class="mast"><div class="shell mast-inner">
+      <a class="wordmark" href="index.html" aria-label="刘旭晗，作品集首页">
+        <span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><b>刘旭晗</b><span class="nav-split"></span><span class="word-en" lang="en">ENGINEERING PORTFOLIO</span>
+      </a>
+      <nav aria-label="主导航"><a href="#projects">项目</a><a href="#credentials">证书</a><a href="#about">关于</a></nav>
+    </div></header><main id="main"><div class="shell"><section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy"><p class="overline hero-meta"><span class="signal"></span>东北林业大学<span class="meta-slash">/</span>2027 届本科</p>
+      <h1 id="hero-title">刘旭晗的<br><em>工程作品集</em><span class="period">.</span></h1>
+      <p class="hero-intro">我在东北林业大学学习电子信息工程。从循迹小车的电机调试，到 Linux 控制程序和 Android 播放器，这里记录了我做过的设计、联调与验证。</p>
+      <div class="hero-actions"><a class="button solid" href="#projects">浏览项目 <span aria-hidden="true">↓</span></a>
+      <a class="underlink" href="mailto:2830517989@qq.com">邮件联系 <span aria-hidden="true">↗</span></a></div></div>
+      <figure class="hero-plate">
+        <div class="plate-bar"><span><i class="amber-led"></i>实验台影像</span><span lang="en">AoA / RF</span></div>
+        <a class="plate-photo" href="aoa.html" aria-label="查看室时寻踪项目">
+          <img src="assets/aoa-node.webp" alt="绿色天线阵列中央安装着定位主板，排线连接上下两层电路" fetchpriority="high">
+          <i class="bracket tl"></i><i class="bracket tr"></i><i class="bracket bl"></i><i class="bracket br"></i>
+          <span class="photo-index"><i></i>节点侧面</span>
+        </a>
+        <figcaption><div><span class="plate-micro" lang="en">FIELD RECORD</span><a href="aoa.html">室时寻踪 <span>/ 蓝牙定位节点</span></a></div><a class="plate-open" href="aoa.html" aria-label="打开室时寻踪项目">↗</a></figcaption>
+      </figure>
+    </section></div><section id="projects" class="projects shell" aria-labelledby="projects-title">
+    <div class="section-head"><div class="section-title"><p class="kicker" lang="en"><i></i>Selected projects</p><h2 id="projects-title">项目索引</h2></div><div class="filters" aria-label="按项目类别筛选"><button type="button" data-filter="all" aria-pressed="true">全部</button><button type="button" data-filter="software" aria-pressed="false">软件工程</button><button type="button" data-filter="research" aria-pressed="false">竞赛与科研</button><button type="button" data-filter="lab" aria-pressed="false">硬件实训</button></div></div>
+    <p class="sr" id="filter-status" role="status"></p><div class="features"><article class="feature" data-category="software">
+    <a class="feature-link" href="edgetrack-rt.html"><div class="edge-art" role="img" aria-label="时序示意。视觉观测 30 赫兹，控制更新 100 赫兹。">
+        <div class="scope-head"><span>EdgeTrack<span class="edge-rt"> / RT</span></span><small>SOFTWARE IN THE LOOP</small></div>
+        <div class="scope-plot"><div class="scope-axis"><span>OBS</span><span>CTRL</span></div><canvas class="scope" aria-hidden="true"></canvas></div>
+        <div class="scope-foot"><span><i class="legend-dot"></i>观测 30 Hz</span><span><i class="legend-dot control"></i>控制 100 Hz</span><span class="axis-end">时序示意</span></div>
+    </div><div class="feature-info"><p class="eyeline">个人工程 <i>/</i> Linux 软件在环</p>
+    <div class="card-title"><h3>EdgeTrack-RT</h3><span aria-hidden="true" class="arrow">↗</span></div><p class="feature-desc">用虚拟串口把视觉、控制和模拟 MCU 接在一起，验证观测中断后的状态切换。</p><ul class="tags"><li>C11</li><li>Linux</li><li>PTY</li></ul></div></a></article><article class="feature" data-category="software">
+    <a class="feature-link" href="yingxia.html"><div class="phone-art"><div class="phone-type" aria-hidden="true"><span lang="en">YingXia</span><small>LOCAL VIDEO PLAYER</small></div>
+    <div class="phone phone-a"><img src="assets/yingxia-01-home.webp" alt="映匣片库真实界面" loading="eager" decoding="async"></div><div class="phone phone-b"><img src="assets/yingxia-02-player.webp" alt="映匣播放页真实界面" loading="eager" decoding="async"></div></div><div class="feature-info"><p class="eyeline">个人开源应用 <i>/</i> v2.0.4 功能演示</p>
+    <div class="card-title"><h3>映匣 <small>YingXia Player</small></h3><span aria-hidden="true" class="arrow">↗</span></div><p class="feature-desc">一款给本地视频用的 Android 播放器，支持续播、时间书签和加密保险箱。</p><ul class="tags"><li>Kotlin</li><li>Jetpack Compose</li><li>Media3</li></ul></div></a></article></div>
+    <div class="archive"><article class="index-row" data-category="research"><a href="aoa.html">
+      <div class="row-art"><img src="assets/aoa-array.webp" alt="实物天线阵列" loading="lazy" decoding="async"></div><div class="row-name"><p class="eyeline">竞赛与科研 <i>/</i> 2025.10 — 2026.07</p><h3>室时寻踪</h3><p class="row-desc">参与定位节点和无线通信联调，负责端到端功能与复杂室内环境下的稳定性测试。</p></div>
+      <span class="row-stack">Bluetooth AoA · STM32</span><span aria-hidden="true" class="arrow">↗</span></a></article><article class="index-row" data-category="research"><a href="balancing-car.html">
+      <div class="row-art"><img src="assets/balancing-car-prototype.webp" alt="整机实拍 · 循迹小车底盘与上方的滚球轨道" loading="lazy" decoding="async"></div><div class="row-name"><p class="eyeline">竞赛与科研 <i>/</i> 2026.08</p><h3>车载平衡滚球</h3><p class="row-desc">主导底盘循迹，平滑启停和转弯时的速度变化，配合验证滚球的稳定性。</p></div>
+      <span class="row-stack">差速循迹 · 速度斜坡</span><span aria-hidden="true" class="arrow">↗</span></a></article><article class="index-row" data-category="research"><a href="line-car.html">
+      <div class="row-art"><div aria-hidden="true" class="pictogram pic-line"><i></i><b></b></div></div><div class="row-name"><p class="eyeline">竞赛与科研 <i>/</i> 2024.08</p><h3>自动循迹行驶小车</h3><p class="row-desc">参与小车软硬件联调，验证循迹信号、航向角与双轮速度控制的配合。</p></div>
+      <span class="row-stack">STM32F407 · 8 路循迹</span><span aria-hidden="true" class="arrow">↗</span></a></article><article class="index-row" data-category="lab"><a href="gesture.html">
+      <div class="row-art"><img src="assets/gesture-bench.webp" alt="云台调试现场" loading="lazy" decoding="async"></div><div class="row-name"><p class="eyeline">硬件实训 <i>/</i> 2025.06 — 2025.07</p><h3>双单片机手势控制云台</h3><p class="row-desc">佩戴端采集姿态，经蓝牙传到云台端，用定时器 PWM 驱动双轴舵机。</p></div>
+      <span class="row-stack">AI8051U · UART</span><span aria-hidden="true" class="arrow">↗</span></a></article><article class="index-row" data-category="lab"><a href="ecg.html">
+      <div class="row-art"><img src="assets/ecg-pcb.webp" alt="实训电路 PCB" loading="lazy" decoding="async"></div><div class="row-name"><p class="eyeline">硬件实训 <i>/</i> 课程实践</p><h3>心电检测电路优化</h3><p class="row-desc">用示波器排查接触与噪声问题，修订已有实训方案的原理图和 PCB。</p></div>
+      <span class="row-stack">立创 EDA · PCB</span><span aria-hidden="true" class="arrow">↗</span></a></article><article class="index-row" data-category="research"><a href="vision-car.html">
+      <div class="row-art"><div aria-hidden="true" class="pictogram pic-vision"><i></i><b></b></div></div><div class="row-name"><p class="eyeline">竞赛与科研 <i>/</i> 2025</p><h3>视觉循迹小车与二维云台</h3><p class="row-desc">围绕底盘循迹、视觉采集和串口数据交换，参与运动条件下的模块联调。</p></div>
+      <span class="row-stack">MSPM0 · OpenMV</span><span aria-hidden="true" class="arrow">↗</span></a></article></div>
+    <a class="labs-link" href="labs.html" data-category="lab"><span class="lab-symbol" aria-hidden="true">＋</span><span><b>更多课程实验</b><small>TOF 串口测距、FPGA 数字逻辑、高频电路与软件课设</small></span><span aria-hidden="true" class="arrow">↗</span></a>
+    </section>
+    <section id="credentials" class="credentials" aria-labelledby="credentials-title"><div class="shell">
+    <div class="section-head"><div class="section-title"><p class="kicker" lang="en"><i></i>Honors & credentials</p><h2 id="credentials-title">奖项与证书</h2></div></div>
+    <div class="cert-grid"><article class="cert-card"><div class="cert-image"><a class="zoom " href="assets/cert-second.webp" data-zoom="credentials" data-caption="黑龙江省大学生电子设计竞赛（TI 杯） · 省级二等奖" aria-label="放大查看黑龙江省大学生电子设计竞赛（TI 杯） · 省级二等奖"><img src="assets/cert-second.webp" alt="黑龙江省大学生电子设计竞赛（TI 杯） · 省级二等奖" loading="lazy" decoding="async"><span class="expand" aria-hidden="true">⤢</span></a></div>
+    <div class="cert-meta"><time>2024.08</time><span>省级二等奖</span></div><h3>黑龙江省大学生电子设计竞赛（TI 杯）</h3><p>自动行驶小车</p><a class="cert-link" href="line-car.html">关联项目 ↗</a></article><article class="cert-card"><div class="cert-image"><a class="zoom " href="assets/cert-third.webp" data-zoom="credentials" data-caption="黑龙江省大学生电子设计竞赛 · 省级三等奖" aria-label="放大查看黑龙江省大学生电子设计竞赛 · 省级三等奖"><img src="assets/cert-third.webp" alt="黑龙江省大学生电子设计竞赛 · 省级三等奖" loading="lazy" decoding="async"><span class="expand" aria-hidden="true">⤢</span></a></div>
+    <div class="cert-meta"><time>2026.08</time><span>省级三等奖</span></div><h3>黑龙江省大学生电子设计竞赛</h3><p>H 组 · 车载平衡滚球运动控制系统</p><a class="cert-link" href="balancing-car.html">关联项目 ↗</a></article><article class="cert-card"><div class="cert-image"><a class="zoom " href="assets/cert-dachuang.webp" data-zoom="credentials" data-caption="大学生创新创业训练计划项目 · 省级项目结题" aria-label="放大查看大学生创新创业训练计划项目 · 省级项目结题"><img src="assets/cert-dachuang.webp" alt="大学生创新创业训练计划项目 · 省级项目结题" loading="lazy" decoding="async"><span class="expand" aria-hidden="true">⤢</span></a></div>
+    <div class="cert-meta"><time>2026.07</time><span>省级项目结题</span></div><h3>大学生创新创业训练计划项目</h3><p>室时寻踪 · 黑龙江省教育厅</p><a class="cert-link" href="aoa.html">关联项目 ↗</a></article><article class="cert-card"><div class="cert-image"><a class="zoom " href="assets/cert-gold.webp" data-zoom="credentials" data-caption="第十一届成栋杯 · 挑战杯赛道 · 院赛金奖" aria-label="放大查看第十一届成栋杯 · 挑战杯赛道 · 院赛金奖"><img src="assets/cert-gold.webp" alt="第十一届成栋杯 · 挑战杯赛道 · 院赛金奖" loading="lazy" decoding="async"><span class="expand" aria-hidden="true">⤢</span></a></div>
+    <div class="cert-meta"><time>2025.11</time><span>院赛金奖</span></div><h3>第十一届成栋杯 · 挑战杯赛道</h3><p>室时寻踪 · 计算机与控制工程学院</p><a class="cert-link" href="aoa.html">关联项目 ↗</a></article><article class="cert-card"><div class="cert-image"><a class="zoom " href="assets/cert-silver.webp" data-zoom="credentials" data-caption="第十一届成栋杯 · 国创赛赛道 · 院赛银奖" aria-label="放大查看第十一届成栋杯 · 国创赛赛道 · 院赛银奖"><img src="assets/cert-silver.webp" alt="第十一届成栋杯 · 国创赛赛道 · 院赛银奖" loading="lazy" decoding="async"><span class="expand" aria-hidden="true">⤢</span></a></div>
+    <div class="cert-meta"><time>2025.11</time><span>院赛银奖</span></div><h3>第十一届成栋杯 · 国创赛赛道</h3><p>室时寻踪 · 计算机与控制工程学院</p><a class="cert-link" href="aoa.html">关联项目 ↗</a></article><article class="cert-card"><div class="cert-image"><a class="zoom " href="assets/cert-harmony.webp" data-zoom="credentials" data-caption="HarmonyOS 应用开发者基础认证 · 专业认证" aria-label="放大查看HarmonyOS 应用开发者基础认证 · 专业认证"><img src="assets/cert-harmony.webp" alt="HarmonyOS 应用开发者基础认证 · 专业认证" loading="lazy" decoding="async"><span class="expand" aria-hidden="true">⤢</span></a></div>
+    <div class="cert-meta"><time>2025.04</time><span>专业认证</span></div><h3>HarmonyOS 应用开发者基础认证</h3><p>华为开发者联盟 · 有效至 2027.04.20</p></article></div>
+    </div></section>
+    <section id="about" class="about shell" aria-labelledby="about-title"><div><div class="section-title"><p class="kicker" lang="en"><i></i>About</p><h2 id="about-title">关于我</h2></div>
+    <p class="about-copy">我是刘旭晗，关注嵌入式软件开发与系统联调。调试时，我习惯先区分问题出在采集、传输还是执行，再通过串口日志、示波器或软件在环测试验证判断。</p>
+    <a class="underlink" href="mailto:2830517989@qq.com">2830517989@qq.com ↗</a></div>
+    <dl class="bio"><div><dt>教育</dt><dd>东北林业大学 · 电子信息工程本科<small>2023.09 — 2027.06（预计）</small></dd></div>
+    <div><dt>学业</dt><dd>GPA 3.32，专业前 40%<small>2025–2026 学年校优秀学生奖学金</small></dd></div>
+    <div><dt>课程</dt><dd>嵌入式操作系统 98 分<small>移动终端程序设计 97 分 · 单片机原理与应用 94 分</small></dd></div>
+    <div><dt>英语</dt><dd>大学英语四级，口试良好</dd></div></dl></section></main><footer><div class="shell footer-inner"><span>刘旭晗 <i>/</i> 工程作品集</span>
+    <a href="mailto:2830517989@qq.com">邮件联系 ↗</a><a href="https://github.com/QAQ-cmyk">GitHub ↗</a><a class="top" href="#top">回到顶部 ↑</a></div></footer>
+<dialog id="viewer" aria-labelledby="viewer-title"><div class="viewer-head"><span id="viewer-title"></span><button type="button" data-close aria-label="关闭大图">关闭 ×</button></div>
+<div class="viewer-stage"><img id="viewer-image" alt=""></div><div class="viewer-nav"><button type="button" data-prev>← 上一张</button><span id="viewer-count" aria-live="polite"></span><button type="button" data-next>下一张 →</button></div></dialog>
+</body></html>

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN" id="top"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6f4ec"><title>EdgeTrack-RT · 刘旭晗</title><meta name="description" content="用虚拟串口把视觉、控制和模拟 MCU 接在一起，验证观测中断后的状态切换。">
+<link rel="icon" href="assets/mark.png"><link rel="stylesheet" href="style.css"><script src="site.js" defer></script></head>
+<body><a class="skip" href="#main">跳到正文</a>
+    <header class="mast"><div class="shell mast-inner">
+      <a class="wordmark" href="index.html" aria-label="刘旭晗，作品集首页">
+        <span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><b>刘旭晗</b><span class="nav-split"></span><span class="word-en" lang="en">ENGINEERING PORTFOLIO</span>
+      </a>
+      <nav aria-label="主导航"><a href="index.html#projects">项目</a><a href="index.html#credentials">证书</a><a href="index.html#about">关于</a></nav>
+    </div></header><main id="main"><div class="shell case"><section class="case-header"><p class="crumb"><a href="index.html#projects">← 项目索引</a><span>/</span>软件工程</p>
+    <p class="kicker" lang="en"><i></i>Real-time systems</p><h1>EdgeTrack-RT</h1><p class="case-sub">跨端视觉与实时控制</p><p class="case-lead">视觉每秒给出 30 次观测，控制端每秒更新 100 次。这个项目研究两端如何交换数据，以及观测中断时系统该怎样响应。</p>
+    <dl class="case-meta"><div><dt>项目性质</dt><dd>个人工程</dd></div><div><dt>我的分工</dt><dd>协议、控制与系统验证</dd></div>
+    <div><dt>验证环境</dt><dd>Linux 软件在环</dd></div></dl></section><section class="case-section" id="demo"><div class="section-title"><p class="kicker" lang="en"><i></i>Signal timing</p><h2 id="timing-title">观测中断时会发生什么</h2></div>
+    <div class="edge-lab" data-mode-panel><div class="edge-art edge-interactive" role="img" aria-label="时序示意。视觉观测 30 赫兹，控制更新 100 赫兹。">
+        <div class="scope-head"><span>EdgeTrack<span class="edge-rt"> / RT</span></span><small>SOFTWARE IN THE LOOP</small></div>
+        <div class="scope-plot"><div class="scope-axis"><span>OBS</span><span>CTRL</span></div><canvas class="scope" aria-hidden="true"></canvas></div>
+        <div class="scope-foot"><span><i class="legend-dot"></i>观测 30 Hz</span><span><i class="legend-dot control"></i>控制 100 Hz</span><span class="axis-end">时序示意</span></div>
+    </div><div class="edge-console"><div class="modes" aria-label="选择观测条件"><button type="button" data-mode="tracking" aria-pressed="true">正常观测</button><button type="button" data-mode="coast" aria-pressed="false">短时丢帧</button><button type="button" data-mode="stop" aria-pressed="false">持续中断</button><button type="button" data-mode="recover" aria-pressed="false">观测恢复</button></div>
+    <output class="mode-result" aria-live="polite"><strong>TRACKING</strong><span>持续收到新观测，控制端在两个观测点之间继续更新。</span></output></div></div>
+    <p class="caption">按设计频率绘制的交互时序示意。项目验证环境为 Linux 与虚拟 MCU 的软件在环系统，FreeRTOS 接口处于移植骨架阶段。</p></section><section class="case-section case-work"><div class="section-title"><p class="kicker" lang="en"><i></i>Engineering notes</p><h2 id="work-title">我的工作</h2></div><div class="work-body"><div><h3>让同一套核心跨端运行</h3><p>我将协议编解码、校验和控制逻辑放入纯 C11 静态库，避免依赖 POSIX 接口和运行时堆分配。Linux 负责调度与收发，移植层为 FreeRTOS 和 UART DMA 预留接口。</p></div><div><h3>协调两种更新频率</h3><p>视觉端送入质心观测，控制端按定时器节拍预测并更新状态。Linux 端用 epoll 处理串口事件，通过 PTY 与单独运行的虚拟 MCU 交换帧。</p></div><div><h3>验证异常后的恢复</h3><p>为连续丢帧、损坏的串口帧和通信恢复设计处理路径。用单元测试、端到端测试及 ASan、UBSan 检查解析边界和状态切换。</p></div><ul class="tags"><li>C11</li><li>Linux</li><li>PTY</li><li>卡尔曼滤波</li></ul></div></section><div class="case-bottom"><a href="index.html#projects">← 全部项目</a><a href="yingxia.html">下一项 · 映匣 →</a></div></div></main><footer><div class="shell footer-inner"><span>刘旭晗 <i>/</i> 工程作品集</span>
+    <a href="mailto:2830517989@qq.com">邮件联系 ↗</a><a href="https://github.com/QAQ-cmyk">GitHub ↗</a><a class="top" href="#top">回到顶部 ↑</a></div></footer>
+<dialog id="viewer" aria-labelledby="viewer-title"><div class="viewer-head"><span id="viewer-title"></span><button type="button" data-close aria-label="关闭大图">关闭 ×</button></div>
+<div class="viewer-stage"><img id="viewer-image" alt=""></div><div class="viewer-nav"><button type="button" data-prev>← 上一张</button><span id="viewer-count" aria-live="polite"></span><button type="button" data-next>下一张 →</button></div></dialog>
+</body></html>
